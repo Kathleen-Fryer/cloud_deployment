@@ -85,7 +85,7 @@ def generate_form():
 @app.route("/", methods=["POST"])
 def post_message():
     # We extract the message from the request
-    message = request.form["message"]
+    message = request.form["Message"]
 
     # Insert a new message record into the database
     connection = psycopg.connect(POSTGRES_URL)
